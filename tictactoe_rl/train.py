@@ -18,8 +18,6 @@ from tictactoe_rl.agent import QAgent
 from tictactoe_rl.evaluate import match, optimal_move_rate
 from tictactoe_rl.game import MinimaxPlayer, RandomPlayer
 
-import utils.transport
-import utils.session
 ROOT = Path(__file__).resolve().parent.parent
 MODELS_DIR, REPORTS_DIR = ROOT / "models", ROOT / "reports"
 FIGURES_DIR = REPORTS_DIR / "figures"
